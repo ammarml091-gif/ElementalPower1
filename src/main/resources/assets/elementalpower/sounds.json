@@ -1,0 +1,102 @@
+{
+ "cast_fire": {
+  "sounds": [
+   "elementalpower:cast_fire"
+  ]
+ },
+ "cast_ice": {
+  "sounds": [
+   "elementalpower:cast_ice"
+  ]
+ },
+ "cast_lightning": {
+  "sounds": [
+   "elementalpower:cast_lightning"
+  ]
+ },
+ "cast_nature": {
+  "sounds": [
+   "elementalpower:cast_nature"
+  ]
+ },
+ "impact_fire": {
+  "sounds": [
+   "elementalpower:impact_fire"
+  ]
+ },
+ "impact_ice": {
+  "sounds": [
+   "elementalpower:impact_ice"
+  ]
+ },
+ "impact_lightning": {
+  "sounds": [
+   "elementalpower:impact_lightning"
+  ]
+ },
+ "impact_nature": {
+  "sounds": [
+   "elementalpower:impact_nature"
+  ]
+ },
+ "swing": {
+  "sounds": [
+   "elementalpower:swing"
+  ]
+ },
+ "heavy": {
+  "sounds": [
+   "elementalpower:heavy"
+  ]
+ },
+ "dash": {
+  "sounds": [
+   "elementalpower:dash"
+  ]
+ },
+ "ultimate": {
+  "sounds": [
+   "elementalpower:ultimate"
+  ]
+ },
+ "level_up": {
+  "sounds": [
+   "elementalpower:level_up"
+  ]
+ },
+ "awaken": {
+  "sounds": [
+   "elementalpower:awaken"
+  ]
+ },
+ "boss_hurt": {
+  "sounds": [
+   "elementalpower:boss_hurt"
+  ]
+ },
+ "boss_death": {
+  "sounds": [
+   "elementalpower:boss_death"
+  ]
+ },
+ "boss_roar_fire": {
+  "sounds": [
+   "elementalpower:boss_roar_fire"
+  ]
+ },
+ "boss_roar_ice": {
+  "sounds": [
+   "elementalpower:boss_roar_ice"
+  ]
+ },
+ "boss_roar_lightning": {
+  "sounds": [
+   "elementalpower:boss_roar_lightning"
+  ]
+ },
+ "boss_roar_nature": {
+  "sounds": [
+   "elementalpower:boss_roar_nature"
+  ]
+ }
+}

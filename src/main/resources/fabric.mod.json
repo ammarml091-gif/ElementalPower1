@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "elementalpower",
+  "version": "${version}",
+  "name": "Elemental Power",
+  "description": "RPG action mod: elemental magic, custom combat, bosses and progression.",
+  "license": "MIT",
+  "icon": "assets/elementalpower/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.elementalpower.ElementalPowerMod"],
+    "client": ["com.elementalpower.client.ElementalPowerClient"]
+  },
+  "mixins": [{ "config": "elementalpower.mixins.json", "environment": "client" }],
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*",
+    "geckolib": ">=4.8"
+  }
+}

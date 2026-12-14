@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "elementalpower:ice"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "elementalpower:ice"
+   }
+  ]
+ }
+}
